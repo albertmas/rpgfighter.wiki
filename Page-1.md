@@ -1,2 +1,2 @@
 helloo
-Home: https://github.com/albertmas/rpgfighter/wiki
+[Home] (https://github.com/albertmas/rpgfighter/wiki)
